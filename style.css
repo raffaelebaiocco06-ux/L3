@@ -33,8 +33,10 @@ main {
   background-color: khaki;
   color: darkslategray;
 }
-.crosso {
+.r {
   color: rgb(130, 0, 0);
+}
+.crosso {
   margin: 0;
   border-left: 3px solid #ffd877;
   padding-left: 10px;
