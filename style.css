@@ -6,7 +6,8 @@
   font-weight: 500;
   font-style: normal;
 }
-body {
+body,
+p {
   margin: 0;
 }
 header,
@@ -28,7 +29,7 @@ main {
 }
 
 .paragrafo {
-  border-top: 3px solid #ffd877;
+  border-top: 2px solid #ffd877;
   padding: 0.5px;
   background-color: khaki;
   color: darkslategray;
