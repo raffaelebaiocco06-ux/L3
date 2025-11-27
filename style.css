@@ -33,6 +33,7 @@ main {
   padding: 0.5px;
   background-color: khaki;
   color: darkslategray;
+  height: 20px;
 }
 .r {
   color: rgb(130, 0, 0);
